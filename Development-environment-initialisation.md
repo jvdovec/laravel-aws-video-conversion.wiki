@@ -1,5 +1,3 @@
-# Development environment initialisation
-
 1. Clone the repo
 ```sh
 git clone https://github.com/jvdovec/laravel-aws-video-conversion.git
