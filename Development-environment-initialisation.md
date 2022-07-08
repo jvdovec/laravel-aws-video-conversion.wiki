@@ -1,16 +1,16 @@
-1. Clone the repo
+## Clone the repo
 ```sh
 git clone https://github.com/jvdovec/laravel-aws-video-conversion.git
 ```
 
 ## Laravel Sail (Docker environment)
 
-2. Make sure no other Docker containers are running
+1. Make sure no other Docker containers are running
 ```sh
 docker ps
 ```
 
-3. First installation of vendor packages (including Laravel Sail) - one-time only, please run following command in the root of the cloned repository
+2. First installation of vendor packages (including Laravel Sail) - one-time only, please run following command in the root of the cloned repository
 ```sh
 docker run --rm \
     -u "$(id -u):$(id -g)" \
@@ -20,12 +20,20 @@ docker run --rm \
     composer install --ignore-platform-reqs
 ```
 
-4. Create .env file from template:
+3. Create .env file from template:
 ```sh
 cp .env.example .env
 ```
 
-5. Generate application key:
+4. Generate application key:
 ```sh
 ./vendor/bin/sail artisan artisan key:generate --ansi
 ```
+
+## Make bash shortcuts executable
+```sh
+chmod +x phpcsfixer
+chmod +x larastan
+```
+
+
