@@ -1,1 +1,1 @@
-Choose the section from the sidebar. 
+Welcome to the wiki! Check in the sidebar which topic is interesting for you. ➡️
