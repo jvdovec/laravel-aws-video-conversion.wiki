@@ -1,1 +1,1 @@
-Welcome to the laravel-aws-video-conversion wiki!
+Choose the section from the sidebar. 
