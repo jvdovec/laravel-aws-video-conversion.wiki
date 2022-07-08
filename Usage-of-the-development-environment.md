@@ -20,5 +20,13 @@ Your app will be reachable at http://localhost/
 You can run this coding standards fixer by calling bash script alias:
 
 ```sh
-phpcsfixer
+./phpcsfixer
+```
+
+## Larastan (PHPStan analysis)
+
+You can run this coding standards fixer by calling bash script alias:
+
+```sh
+./larastan
 ```
