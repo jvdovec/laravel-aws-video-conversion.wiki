@@ -30,10 +30,4 @@ cp .env.example .env
 ./vendor/bin/sail artisan artisan key:generate --ansi
 ```
 
-## Make bash shortcuts executable
-```sh
-chmod +x phpcsfixer
-chmod +x larastan
-```
-
 
