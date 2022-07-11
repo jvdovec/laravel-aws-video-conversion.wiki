@@ -47,4 +47,4 @@ You can run this coding standards fixer by calling bash script alias:
 
 ## Ray (debugging tool from Spatie)
 
-If you set up the development environment correctly, you cas use Ray in the project. For usage refer to Ray documentation - https://spatie.be/docs/ray/v1/introduction
+If you [set up the development environment correctly](https://github.com/jvdovec/laravel-aws-video-conversion/wiki/Development-environment-initialisation#ray-debugging-tool-from-spatie), you cas use Ray in the project. For usage refer to Ray documentation - https://spatie.be/docs/ray/v1/introduction
