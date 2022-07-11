@@ -15,6 +15,20 @@ Your app will be reachable at http://localhost/
 3. (Optional) Create bash alias for sail
    -> https://laravel.com/docs/9.x/sail#configuring-a-bash-alias
 
+## Running tests
+
+You can use Laravel wrapper (with Sail) like this:
+
+```sh
+./vendor/bin/sail test
+```
+
+or directly:
+
+```sh
+./vendor/bin/phpunit
+```
+
 ## PHP Coding Standards Fixer
 
 You can run this coding standards fixer by calling bash script alias:
