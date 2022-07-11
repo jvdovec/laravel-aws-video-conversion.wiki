@@ -30,4 +30,12 @@ cp .env.example .env
 ./vendor/bin/sail artisan artisan key:generate --ansi
 ```
 
+## Ray (debugging tool from Spatie)
+
+1. Get into root folder of cloned repository and obtain full absolute path
+```sh
+pwd
+```
+
+2. Save that full absolute path into `RAY_LOCAL_PATH` environmental variable in .env file
 
