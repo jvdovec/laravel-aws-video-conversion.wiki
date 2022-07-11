@@ -30,3 +30,7 @@ You can run this coding standards fixer by calling bash script alias:
 ```sh
 ./larastan
 ```
+
+## Ray (debugging tool from Spatie)
+
+If you set up the development environment correctly, you cas use Ray in the project. For usage refer to Ray documentation - https://spatie.be/docs/ray/v1/introduction
